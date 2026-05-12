@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-evolved",
+  "version": "0.1.0",
+  "description": "Claude Code architecture analysis + evolved implementation based on npm source map leak",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "agent",
+    "claude-code"
+  ],
+  "author": "龙虾3号",
+  "license": "MIT"
+}
